@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workforce Evolve</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Workforce Evolve</h1>
+        <p>Upskilling and Reskilling Platform for Automation Disruption</p>
+    </header>
+    
+    <main>
+        <section id="assessment-section" class="card">
+            <h2>Skill Assessment</h2>
+            <p>Start your personalized skill assessment to identify your learning path.</p>
+            <button id="start-assessment-btn" class="btn">Start Assessment</button>
+            <div id="assessment-result" class="hidden">
+                <h3>Your Personalized Learning Path:</h3>
+                <ul id="learning-path"></ul>
+            </div>
+            <button id="restart-assessment-btn" class="btn hidden">Restart Assessment</button>
+        </section>
+
+        <section id="progress-section" class="card">
+            <h2>Your Progress</h2>
+            <p>Track your learning journey and see your progress below:</p>
+            <div id="progress-dashboard">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <p>Progress: <span id="progress-percentage">0%</span></p>
+                <button id="next-step-btn" class="btn hidden">Next Step</button>
+                <input type="range" id="progress-slider" min="0" max="100" value="0" class="slider hidden">
+                <button id="pause-progress-btn" class="btn hidden">Pause Progress</button>
+                <div id="feedback" class="feedback hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Workforce Evolve. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
